@@ -8,8 +8,9 @@
 
 ### Projets
 
-- **Nocturne** : *Loup Garou pour une nuit* en mod Minecraft.
 - **Ubi sunt** : un god sim.
+- **AbyssCommune** : serveur roleplay sur Vintage Story, et ses mods custom.
+- **Nocturne** : *Loup Garou pour une nuit* en mod Minecraft.
 
 ### Stats
 
