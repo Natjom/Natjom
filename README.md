@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Michroma&weight=400&size=40&duration=2000&pause=2500&color=00E5FF&background=05001300&center=true&vCenter=true&width=800&height=51&lines=Natjom;D%C3%A9veloppeur+Java+%C2%B7+C%23+%C2%B7+C%2B%2B;Natjom;Programmation+orient%C3%A9e+objet" alt="Natjom" />
+  <img src="https://readme-typing-svg.demolab.com?font=Michroma&weight=400&size=40&duration=2000&pause=2500&color=00E5FF&background=05001300&center=true&vCenter=true&width=800&height=51&lines=Natjom;D%C3%A9veloppeur+Java+%C2%B7+C%23+%C2%B7+C%2B%2B;Natjom;Programmation+orient%C3%A9e+objet;Natjom;Game+dev+%C2%B7+Modding" alt="Natjom" />
 </p>
 
 <p align="center">
@@ -8,9 +8,9 @@
 
 ### Projets
 
+- **Nocturne** : *Loup Garou pour une nuit* en mod Minecraft.
 - **Ubi sunt** : un god sim.
 - **AbyssCommune** : serveur roleplay sur Vintage Story, et ses mods custom.
-- **Nocturne** : *Loup Garou pour une nuit* en mod Minecraft.
 
 ### Stats
 
@@ -24,7 +24,7 @@
 </p>
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=Natjom&color=00E5FF&style=flat-square" alt="Visiteurs" />
+  <sub>Discord : Natjom</sub>
   <br/>
   <sub><i>Ubi sunt ?</i></sub>
 </p>
