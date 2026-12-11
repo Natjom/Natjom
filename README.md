@@ -24,6 +24,16 @@
 </p>
 
 <p align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Natjom&theme=tokyonight&bg_color=050013&color=A9B4C2&title_color=00E5FF&line=00E5FF&point=FF2D95&area=true&area_color=00E5FF&hide_border=true&radius=5" alt="Graphe d'activité" />
+</p>
+
+<p align="center">
+  <a href="https://spotify-github-profile.kittinanx.com/api/view?uid=31h64mu6qz2qgoi25kzohgnfxday&redirect=true">
+    <img src="https://spotify-github-profile.kittinanx.com/api/view?uid=31h64mu6qz2qgoi25kzohgnfxday&cover_image=true&theme=novatorem&show_offline=true&background_color=050013&interchange=false&profanity=false&hide_remaster=false&bar_color=FF2D95&bar_color_cover=false" alt="En écoute sur Spotify" />
+  </a>
+</p>
+
+<p align="center">
   <sub>Discord : Natjom</sub>
   <br/>
   <sub><i>Ubi sunt ?</i></sub>
